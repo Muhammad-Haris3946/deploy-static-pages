@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home | Minimal Accessible Site</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip link for keyboard users -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title">Minimal Accessible Site</h1>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section aria-labelledby="intro-heading">
+      <h2 id="intro-heading">Welcome</h2>
+      <p>
+        This is a fast, accessible static website built with semantic HTML and
+        lightweight CSS. It’s designed to score 90+ in Lighthouse for both
+        performance and accessibility.
+      </p>
+    </section>
+
+    <section aria-labelledby="features-heading">
+      <h2 id="features-heading">Key Features</h2>
+      <ul>
+        <li>Semantic headings and landmarks for screen readers</li>
+        <li>High color contrast and keyboard navigable links</li>
+        <li>No render-blocking scripts, minimal CSS</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="image-heading">
+      <h2 id="image-heading">Example Image</h2>
+      <figure>
+        <!-- Use a small, optimized image file if you add one -->
+        <img src="hero-small.jpg" alt="Abstract geometric background" width="600" height="300" />
+        <figcaption>Example image with descriptive alternative text.</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Minimal Accessible Site</p>
+    </div>
+    <script>
+      // Tiny inline JS, doesn’t hurt performance
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>
